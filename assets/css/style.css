@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+header, footer {
+  background-color: #222;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+main {
+  padding: 30px;
+}
+
+.api-card {
+  background: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-left: 6px solid #007BFF;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.api-card h2 {
+  margin-top: 0;
+}
+
+.api-card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #007BFF;
+  text-decoration: none;
+  font-weight: bold;
+}

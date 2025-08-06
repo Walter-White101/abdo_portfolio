@@ -1,0 +1,16 @@
+[
+  {
+    "name": "QR Code Generator",
+    "folder": "qr_generator",
+    "description": "Generates QR codes from any input text.",
+    "has_frontend": true,
+    "entry": "index.html"
+  },
+  {
+    "name": "URL Shortener",
+    "folder": "url_shortener",
+    "description": "Simple backend script to shorten long URLs.",
+    "has_frontend": false,
+    "entry": "main.py"
+  }
+]
